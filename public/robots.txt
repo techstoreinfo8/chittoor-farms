@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://chittoor-farms.netlify.app/sitemap.xml
